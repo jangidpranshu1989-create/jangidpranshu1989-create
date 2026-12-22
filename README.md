@@ -2,7 +2,7 @@
 
 # Hi, I'm Pranshu Jangid
 
-**Student builder from Jaipur, India. I make Android apps, AI agents and games.**
+**Student builder from Kota, India. I make Android apps, AI agents and games.**
 
 I build products end to end: native Android in Kotlin and Jetpack Compose, LLM agents that can use a phone or a browser, and 3D games in Godot and Three.js. Most of my work is aimed at Indian users, with Hindi and Hinglish support from day one.
 
