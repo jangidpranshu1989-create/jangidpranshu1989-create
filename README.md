@@ -7,7 +7,7 @@
 I build products end to end: native Android in Kotlin and Jetpack Compose, LLM agents that can use a phone or a browser, and 3D games in Godot and Three.js. Most of my work is aimed at Indian users, with Hindi and Hinglish support from day one.
 
 [![GitHub followers](https://img.shields.io/github/followers/jangidpranshu1989-create?label=Follow&style=flat-square)](https://github.com/jangidpranshu1989-create)
-![Location](https://img.shields.io/badge/Jaipur-India-555?style=flat-square)
+![Location](https://img.shields.io/badge/Kota-India-555?style=flat-square)
 
 </div>
 
